@@ -166,9 +166,16 @@ $ docker logs oai-amf
 [2025-04-25 18:24:30.702] [amf_app] [info] |--------------------------------------------------------------------------------------------------------------------|
 ```
 
+The `docker-compose.yaml` also contains the profiles for the additional 3 UEs, i.e., `oai-nr-ue-3` through `oai-nr-ue-5`.
+
 
 To undeploy the UE containers:
 
 ```
 ./kill_ue.sh
 ```
+
+## Step 3 Deploy the O-RAN SC RIC
+
+Please following the instructions in this guide: https://github.com/5GSEC/5G-Spector/wiki/O%E2%80%90RAN-SC-RIC-Deployment-Guide 
+
